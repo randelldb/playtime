@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sound icon">
+  <path d="M12 36V28H24L36 18V46L24 36H12Z" fill="#0F172A"/>
+  <path d="M42 24C46 28 46 36 42 40" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M48 18C56 26 56 38 48 46" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Friendly cat face">
+  <circle cx="64" cy="68" r="40" fill="#FACC15"/>
+  <path d="M34 42L48 20L56 46" fill="#FDE047"/>
+  <path d="M94 42L80 20L72 46" fill="#FDE047"/>
+  <circle cx="50" cy="68" r="5" fill="#0F172A"/>
+  <circle cx="78" cy="68" r="5" fill="#0F172A"/>
+  <path d="M56 84C60 90 68 90 72 84" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+</svg>

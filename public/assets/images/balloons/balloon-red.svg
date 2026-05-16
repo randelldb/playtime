@@ -1,0 +1,6 @@
+<svg width="128" height="192" viewBox="0 0 128 192" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Red balloon">
+  <ellipse cx="64" cy="70" rx="42" ry="52" fill="#FF5A5F"/>
+  <ellipse cx="50" cy="52" rx="10" ry="14" fill="white" opacity="0.35"/>
+  <path d="M64 122L58 132H70L64 122Z" fill="#E04449"/>
+  <path d="M64 132C64 147 74 149 74 162C74 173 65 176 64 186" stroke="#E5E7EB" stroke-width="4" stroke-linecap="round"/>
+</svg>
